@@ -1,0 +1,9 @@
+# Python Requirements for zen-installer v2.0
+# Professional security tools installer for WSL2
+# Python 3.10+ required
+
+# Terminal UI and formatting
+rich>=13.7.0
+
+# Version comparison utilities
+packaging>=23.0
